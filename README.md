@@ -313,6 +313,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 📱 <a name="social-media"></a>Social Media
 
+- [hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - Local stdio MCP server for Xiaohongshu (RedNote) & Douyin content research via your real desktop browser session (11 tools, no cookie export). Docs: [extensions.zhangxun.org/hongyan](https://extensions.zhangxun.org/hongyan/ai-agent-mcp/)
 > Integration with social media platforms and content sharing services. Enables interaction with social networks and content platforms.
 
 - <img src="https://cdn.simpleicons.org/bluesky/0085FF" height="14"/> [BlueSky](https://github.com/keturiosakys/bluesky-context-server) - Bluesky API integration for querying and searching feeds and posts
